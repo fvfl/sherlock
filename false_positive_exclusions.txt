@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -9,14 +10,16 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+GitBook
 Hashnode
 Hubski
 Instapaper
 Linktree
-LushStories
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
+Pychess
 Rarible
 Realmeye
 Reddit
@@ -25,9 +28,7 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
